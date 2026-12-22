@@ -1,6 +1,6 @@
 # 🛡️ CiberAcademia
 
-Aprende ciberseguridad desde cero (12 años en adelante): 6 etapas, 49 módulos, un Linux real y Python real dentro del navegador, repaso inteligente y panel para adultos.
+Aprende ciberseguridad desde cero (12 años en adelante): 6 etapas, 50 módulos, un Linux real y Python real dentro del navegador, repaso inteligente y panel para adultos.
 
 **Úsala aquí:** https://yourfree343-tech.github.io/ciberacademia/
 
@@ -10,3 +10,4 @@ Aprende ciberseguridad desde cero (12 años en adelante): 6 etapas, 49 módulos,
 - SeaBIOS / VGABIOS — LGPLv3
 - [xterm.js](https://github.com/xtermjs/xterm.js) — MIT (`vm/LICENSE-xterm.txt`)
 - [MicroPython](https://github.com/micropython/micropython) — MIT (`py/LICENSE-micropython.txt`)
+- Tipografías Fredoka, Nunito y JetBrains Mono — SIL Open Font License (`fonts/LICENSE-fuentes-OFL.txt`)
